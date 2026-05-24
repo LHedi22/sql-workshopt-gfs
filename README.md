@@ -178,7 +178,6 @@ exercises students work through on their own branch.
 
 ## Links
 
-- **Demo video:** <!-- add your video link here -->
-- **Blog post:** <!-- add your blog post link here -->
+- **Blog post:** https://dev.to/hedi22/how-i-built-a-live-sql-workshop-where-students-cant-break-anything-2i84
 - **GFS project:** https://github.com/Guepard-Corp/gfs
 - **GFS docs:** https://gfs.guepard.run/
